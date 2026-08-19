@@ -1,0 +1,6 @@
+{
+  "name": "Woodlanthaya (Woodලන්තය)",
+  "description": "Premium custom handcrafted wooden crafts, home decor, toys, and personalized keychains from Sri Lanka with instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
